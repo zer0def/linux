@@ -1497,7 +1497,7 @@ config ARCH_HAS_CHECK_WX
 
 config CHECK_WX
 	bool "Warn on W+X mappings at boot"
-	default STRICT_KERNEL_RWX
+	default y
 	depends on ARCH_HAS_CHECK_WX
 	depends on ARCH_HAS_PTDUMP
 	depends on MMU
